@@ -1,4 +1,5 @@
-https://raw.githubusercontent.com/R041T/R041T/main/fullstack.gif
+<img width="750" height="400" alt="image" src="https://github.com/user-attachments/assets/27d04944-ba4e-4214-911b-225a80f59a47" />
+
 
 Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif) My name is Kittiphat Yotwong
 ==========================================================================================================================================
